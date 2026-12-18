@@ -1,0 +1,13 @@
+resources:
+  jobs:
+    Sample_Job:
+      name: Sample Job
+      tasks:
+        - task_key: Execute_Notebook
+          notebook_task:
+            notebook_path: ../src/notebooks/test.ipynb
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
+      parent_path: /Workspace/Users/suraj.naphade@ascendion.com
